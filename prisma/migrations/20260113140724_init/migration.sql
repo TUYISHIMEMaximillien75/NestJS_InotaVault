@@ -22,7 +22,7 @@ CREATE TABLE "Song" (
     "description" TEXT,
     "sheetPdfUrl" TEXT NOT NULL,
     "audioUrl" TEXT,
-    "videoUrl" TEXT,
+    "videoUrl" TEXT,;
     "externalLink" TEXT,
     "viewCount" INTEGER NOT NULL DEFAULT 0,
     "createdById" TEXT NOT NULL,
